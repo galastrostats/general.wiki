@@ -1,6 +1,6 @@
 Welcome to the general wiki for ASTR 503/703.
 
-[https://github.com/galastrostats/general/wiki/Syllabus](Syllabus)
+[Syllabus](https://github.com/galastrostats/general/wiki/Syllabus)
 
 Here is a list of textbook clarifications.
 
