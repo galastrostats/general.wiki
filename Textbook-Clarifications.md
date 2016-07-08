@@ -1,4 +1,4 @@
-[Errata to _Galaxies in the Universe_](http://www.astro.wisc.edu/~sparke/book/errata.html)
+[Link to errata to _Galaxies in the Universe_](http://www.astro.wisc.edu/~sparke/book/errata.html)
 
 (Our own) notes on _Statistics, Data Mining, and Machine Learning in Astronomy_:
 
