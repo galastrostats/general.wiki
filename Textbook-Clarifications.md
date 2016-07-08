@@ -1,0 +1,1 @@
+Here are some clarifications to the "Statistics, Data Mining, and Machine Learning in Astronomy" text.
