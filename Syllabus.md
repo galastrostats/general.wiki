@@ -1,9 +1,9 @@
 Syllabus (ever-changing!)
 
 Computer Lab Week 1:
-* Linux Tutorial (including emacs tutorial)
-* GitHub Tutorial
-* Python Tutorial 1 under Linux (Data Analysis Basics with IPython)
+* [Linux Tutorial (including emacs tutorial)](https://github.com/galastrostats/getting-started/blob/master/Linux.md)
+* [GitHub Tutorial](https://github.com/galastrostats/getting-started/blob/master/Git.md)
+* [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python.md)
 * Python Tutorial 2 (Programming Basics)
 
 Computer Lab Week 2:
