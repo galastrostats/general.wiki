@@ -1,6 +1,7 @@
 Syllabus (ever-changing!)
 
 Reading Week 1: Ivezic 1.1, 1.2, 1.4 (incl 1.4.1, 1.4.2)
+
 Computer Lab Week 1:
 * [Linux Tutorial (including emacs tutorial)](https://github.com/galastrostats/getting-started/blob/master/Linux.md)
 * [GitHub Tutorial](https://github.com/galastrostats/getting-started/blob/master/Git.md)
@@ -8,6 +9,7 @@ Computer Lab Week 1:
 * Python Tutorial 2 (Programming Basics)
 
 Reading Week 2: Ivezic 1.6 (incl 1.6.1, 1.6.2, skip 1.6.3) & 1.7 -- make Figs. 1.9-1.12 on laptop
+
 Computer Lab Week 2:
 * Remote Linux Access from Laptops -- Setup & Practice
 * Anaconda Installation on Laptops -- revisit Python Tutorial 1 with IPython under Anaconda
