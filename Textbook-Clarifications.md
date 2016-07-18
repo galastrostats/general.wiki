@@ -11,4 +11,4 @@ p. 20
 
 Section 3.2.1:
 p. 81
-- "(i.e., d=<x>)" means in Equation 3.2.7
+- "(i.e., d=xave)" means in Equation 3.2.7
