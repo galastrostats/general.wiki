@@ -14,4 +14,5 @@ p. 81
 - "(i.e., d=xave)" means in Equation 3.2.7
 
 Section 4.8.1:
-p. 165 "these three methods" includes Knuth's method, unnamed at this point in the text but discussed in 5.7.2
+p. 165 
+- "these three methods" includes Knuth's method, unnamed at this point in the text but discussed in 5.7.2
