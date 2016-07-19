@@ -8,18 +8,20 @@ Computer Lab Week 1:
 * [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md)
 * Python Tutorial 2 (Programming Basics)
 
-Reading Week 2: Ivezic 1.6 (incl 1.6.1, 1.6.2, skip 1.6.3) & 1.7 -- make Figs. 1.9-1.12 on laptop
+Reading Week 2: Ivezic 1.6 (incl 1.6.1, 1.6.2, skip 1.6.3) & 1.7 (make Figs. 1.9-1.12 on laptop), Appendix A
 
 Computer Lab Week 2:
 * [Remote Linux Access from Laptops -- Setup & Practice](https://github.com/galastrostats/getting-started/blob/master/Linux-laptop.md)
 * [Anaconda Installation on Laptops -- revisit Python Tutorial 1 with IPython under Anaconda](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
+* Debug and speed up sample code
 * Guided Exploration of Galaxy Properties with RESOLVE, ECO, sql, and python
 * Mini Projects
 
+Reading Week 3: Ivezic Ch. 3 selections
+
 Computer Lab Week 3:
-* Work through Ivezic Appendix A
-* Work through Ivezic Chapter 1
 * Present Mini Projects
+* Tutorials (correlations, random numbers...?)
 * More Guided Exploration of Galaxy Properties (add SDSS, mock catalogs)
 
 Computer Lab Week 4:
