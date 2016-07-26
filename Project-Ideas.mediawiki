@@ -13,4 +13,9 @@
 | perform SED classification by PCA then either compare with galaxy shape/morphology or use to analyze population statistics (e.g. mass function) by class
 | unknown
 | for shape/morphology: generate classes OR use existing classes or continuous params; for MF: try kernel density estimation
+|-
+| 3
+| perform AGN classification or possibly photo-z refinement using KDA (sect. 9.3.5)
+| unknown
+|
 |}
