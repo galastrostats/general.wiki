@@ -18,4 +18,24 @@
 | perform AGN classification or possibly photo-z refinement using KDA (sect. 9.3.5)
 | unknown
 |
+|-
+| 4
+| compare PCA and rival techniques/iterative approaches to optimize identification of physically meaningful drivers of color gradients
+|
+|
+|-
+| 5 
+| fill in missing SDSS spectra using existing spectra as training set
+| 
+|
+|-
+| 6 
+| apply KDA to classify galaxies as AGN or not (use external catalog crossmatch for training set)
+|
+|
+|-
+| 7
+| determine 3D environmental density using KDE adapted to non-spherical problem
+| 
+| 
 |}
