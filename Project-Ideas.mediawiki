@@ -8,4 +8,9 @@
 | example            
 | unknown  
 | none yet but this will be coming soon let's check the wrap
+|-
+| 2 
+| compare SED classification by PCA with galaxy shape/morphology
+| unknown
+| for shape/morphology: generate classes OR use existing classes or continuous params
 |}
