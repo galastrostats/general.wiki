@@ -1,6 +1,6 @@
 ### Levels of Reading Assignment
 
-* **Bold** = Read for understanding
+* **Bold** = Read fully for understanding
 * Plain Text = Skim for awareness
 * _Italics_ = Note for future reference (read titles or enough sentences to understand titles)
 
