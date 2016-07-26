@@ -1,3 +1,6 @@
+Class: MWF 10:10am-11am
+Lab: TBD
+
 ### Levels of Reading Assignment
 
 * **Bold** = Read fully for understanding
@@ -5,6 +8,8 @@
 * _Italics_ = Note for future reference (read titles only or enough sentences to understand titles)
 
 ***
+
+Week 1: Aug 24 Intro, Aug 25 & 26 Computer Lab
 
 Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-2, _1.5_, _1.5.1-10_
 
