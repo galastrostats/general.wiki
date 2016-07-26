@@ -6,7 +6,7 @@
 
 ***
 
-Reading Week 1: Ivezic 1.1, 1.2, 1.4 (incl 1.4.1, 1.4.2)
+Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-2, _1.5_, _1.5.1-10_
 
 Computer Lab Week 1:
 * [Linux Tutorial (including emacs tutorial)](https://github.com/galastrostats/getting-started/blob/master/Linux-workstation.md)
