@@ -48,4 +48,13 @@
 | use the observed axial ratios of galaxies to determine their intrinsic 3D shapes
 | TBD
 | involves Bayesian and Monte Carlo modeling, number of shape families can be tested with cross validation
+|-
+| 10
+| examine the mass-radius-color gradient relation 
+| TBD
+|
+|-
+| 11
+| use mean shift classification to train H_2 prediction and apply to predict H_2 masses for RESOLVE
+| good to show off failure of PCA because H_2 relations are non-linear
 |}
