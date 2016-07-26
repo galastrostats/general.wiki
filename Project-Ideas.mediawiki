@@ -5,9 +5,9 @@
 ! Useful Information  
 |-
 | 1        
-| example            
+| measure gas-star formation relation in presence of upper limits/missing data        
 | unknown  
-| none yet but this will be coming soon let's check the wrap
+| try kernel regression, cross validation, etc.
 |-
 | 2 
 | compare SED classification by PCA with galaxy shape/morphology
