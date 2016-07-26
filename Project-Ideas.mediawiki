@@ -56,5 +56,11 @@
 |-
 | 11
 | use mean shift classification to train H_2 prediction and apply to predict H_2 masses for RESOLVE
+| TBD
 | good to show off failure of PCA because H_2 relations are non-linear
+|-
+| 12
+| assess group velocity dispersions and gaussianity by various methods
+| TBD
+| compare to Figs. 5.5, 5.7, could use 5.8.5
 |}
