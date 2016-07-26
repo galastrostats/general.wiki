@@ -38,4 +38,10 @@
 | determine 3D environmental density using KDE adapted to non-spherical problem
 | 
 | 
+|-
+| 8
+| compute and compare correlation functions for different subpopulations of galaxies selected by different criteria (e.g. evidence of recent star formation of varying timescale/intensity), assess spatial extent of common star formation histories in cosmic web
+| 
+| 
+|-
 |}
