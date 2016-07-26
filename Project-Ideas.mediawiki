@@ -44,4 +44,8 @@
 | TBD
 | 
 |-
+| 9
+| use the observed axial ratios of galaxies to determine their intrinsic 3D shapes
+| TBD
+| involves Bayesian and Monte Carlo modeling, number of shape families can be tested with cross validation
 |}
