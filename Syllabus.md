@@ -2,7 +2,7 @@
 
 * **Bold** = Read fully for understanding
 * Plain Text = Skim for awareness
-* _Italics_ = Note for future reference (read titles or enough sentences to understand titles)
+* _Italics_ = Note for future reference (read titles only or enough sentences to understand titles)
 
 ***
 
