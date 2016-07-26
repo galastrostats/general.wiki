@@ -1,9 +1,10 @@
 Syllabus (ever-changing!)
 
-Levels of Reading Assignment
-**Bold** = Read for understanding
-Plain Text = Skim for awareness
-_Italics_ = Note for future reference (read titles or enough sentences to understand titles)
+# Levels of Reading Assignment
+
+* **Bold** = Read for understanding
+* Plain Text = Skim for awareness
+* _Italics_ = Note for future reference (read titles or enough sentences to understand titles)
 
 Reading Week 1: Ivezic 1.1, 1.2, 1.4 (incl 1.4.1, 1.4.2)
 
