@@ -9,7 +9,7 @@ Lab: TBD
 
 ***
 
-Week 1: Aug 24 Intro, Aug 25 & 26 Computer Lab
+Week 1: Aug 24 Intro, Aug 24/25/26 Computer Lab
 
 Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-2, _1.5_, _1.5.1-10_
 
