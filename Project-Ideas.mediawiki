@@ -10,7 +10,7 @@
 | try kernel regression, cross validation, etc.
 |-
 | 2 
-| compare SED classification by PCA with galaxy shape/morphology
+| perform SED classification by PCA then either compare with galaxy shape/morphology or use to analyze population statistics (e.g. mass function) by class
 | unknown
 | for shape/morphology: generate classes OR use existing classes or continuous params
 |}
