@@ -4,6 +4,8 @@
 * Plain Text = Skim for awareness
 * _Italics_ = Note for future reference (read titles or enough sentences to understand titles)
 
+***
+
 Reading Week 1: Ivezic 1.1, 1.2, 1.4 (incl 1.4.1, 1.4.2)
 
 Computer Lab Week 1:
