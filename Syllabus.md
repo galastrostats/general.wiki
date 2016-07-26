@@ -1,6 +1,4 @@
-Syllabus (ever-changing!)
-
-# Levels of Reading Assignment
+### Levels of Reading Assignment
 
 * **Bold** = Read for understanding
 * Plain Text = Skim for awareness
