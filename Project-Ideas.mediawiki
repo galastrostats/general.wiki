@@ -63,6 +63,7 @@
 | assess group velocity dispersions and gaussianity by various methods
 | TBD
 | compare to Figs. 5.5, 5.7, could use 5.8.5
+|-
 | 13
 | assess shape of baryonic and stellar mass functions using KDE and optimal width/Bayesian block histograms (5.7.2)
 | TBD
