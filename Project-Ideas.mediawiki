@@ -4,7 +4,7 @@
 ! Status  
 ! Useful Information  
 |-
-| 1        
+! 1        
 ! example            
 ! unknown  
 ! none yet            
