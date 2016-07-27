@@ -7,6 +7,7 @@
 *  demonstrate good data display strategies in the final ipython notebook
 
 <b>A few possibilities:</b>
+<b></b>
 
 {| border="1" align="center" style="text-align:center;"
 ! Project Number    
