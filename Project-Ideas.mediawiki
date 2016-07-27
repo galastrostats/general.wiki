@@ -1,4 +1,4 @@
-Each final project should:
+Team projects should:
  * cross chapter boundaries in the Ivezic text
  * compare methods for at least one analysis step, one method per team member
  * employ Bayesian methods at some point
