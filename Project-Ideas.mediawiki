@@ -1,10 +1,10 @@
 Each final project should:
  * cross chapter boundaries in the Ivezic text
- * include a comparison of methods for at least one analysis step, with each team member performing one method
- * use Bayesian methods at some point
- * use cross validation at some point
- * include a consideration of one or more "real data" issues -- errors, outliers, limits, or missing data
- * demonstrate thoughtful data display strategies in plots and figures
+ * compare methods for at least one analysis step, one method per team member
+ * employ Bayesian methods at some point
+ * employ cross validation at some point
+ * consider one or more "real data" issues -- errors, outliers, limits, or missing data
+ * demonstrate good data display strategies in the final ipython notebook
 
 {| border="1" align="center" style="text-align:center;"
 ! Project Number    
