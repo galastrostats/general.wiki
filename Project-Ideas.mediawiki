@@ -6,6 +6,7 @@
 *  consider one or more "real data" issues -- errors, outliers, limits, or missing data
 *  demonstrate good data display strategies in the final ipython notebook
 
+<b>A few possibilities:</b>
 
 {| border="1" align="center" style="text-align:center;"
 ! Project Number    
