@@ -1,10 +1,10 @@
 Team projects should:
- * cross chapter boundaries in the Ivezic text
- * compare methods for at least one analysis step, one method per team member
- * employ Bayesian methods at some point
- * employ cross validation at some point
- * consider one or more "real data" issues -- errors, outliers, limits, or missing data
- * demonstrate good data display strategies in the final ipython notebook
+*  * cross chapter boundaries in the Ivezic text
+*  * compare methods for at least one analysis step, one method per team member
+*  * employ Bayesian methods at some point
+*  * employ cross validation at some point
+*  * consider one or more "real data" issues -- errors, outliers, limits, or missing data
+*  * demonstrate good data display strategies in the final ipython notebook
 
 {| border="1" align="center" style="text-align:center;"
 ! Project Number    
