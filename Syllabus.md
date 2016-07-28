@@ -21,7 +21,7 @@ Computer Lab Week 1:
 
 ***
 
-Reading Week 2: Ivezic **1.6, 1.6.1, 1.6.2,** _1.6.3_, **1.7, Appendix A**
+Reading Week 2: Ivezic **1.6, 1.6.1, 1.6.2,** _1.6.3_, **1.7, Appendix A**   
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
 
 Computer Lab Week 2:
