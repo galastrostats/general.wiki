@@ -37,7 +37,7 @@ Computer Lab Week 2:
 
 Week 3: WF Sep 7/9, Assigned Group Computer Lab Times
 
-Reading Week 3: Ivezic Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.5_, Ch. 3 selections
+Reading Week 3: Ivezic Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.4_, Ch. 3 selections
 
 Computer Lab Week 3:
 * Present Mini Projects
