@@ -9,7 +9,7 @@ Lab: TBD
 
 ***
 
-Week 1: Aug 24 Intro, Aug 24/25/26 Computer Lab
+Week 1: W Aug 24 Intro, Sign-Up Computer Lab Times
 
 Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-2, _1.5_, _1.5.1-10_
 
@@ -20,6 +20,8 @@ Computer Lab Week 1:
 * Python Tutorial 2 (Programming Basics)
 
 ***
+
+Week 2: MWF Aug 29/31/Sep 2, Assigned Group Computer Lab Times
 
 Reading Week 2: Ivezic **1.6, 1.6.1, 1.6.2,** _1.6.3_, **1.7, Appendix A**   
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
@@ -33,7 +35,9 @@ Computer Lab Week 2:
 
 ***
 
-Reading Week 3: Ivezic Ch. 3 selections
+Week 3: WF Sep 7/9, Assigned Group Computer Lab Times
+
+Reading Week 3: Ivezic Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.5_, Ch. 3 selections
 
 Computer Lab Week 3:
 * Present Mini Projects
