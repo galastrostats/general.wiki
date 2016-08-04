@@ -49,20 +49,26 @@ Week 3: WF Sep 7/9, Assigned Group Computer Lab Times
 Reading Week 3: Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3.2.2, 3.3, 3.3.1-3.3.2,** 3.3.3, **3.3.4,** 3.3.5, _3.3.6-3.3.11,_ **3.4,** _3.5.*,_ **3.6, 3.6.1, 3.7** 
 
 Class Week 3:
+* Galaxies as a Population III
 * More guided exploration of galaxy properties (add SDSS)
-* Presentations
+* More Basic Stats
 
 Computer Lab Week 3:
-* Finish and present mini projects
 * Tutorials (Monte Carlo Methods, Correlation Testing)
+* Finish mini projects
 
 ***
 
-Week 4: MWF Sep 12/14/16:
+Week 4: MWF Sep 12/14/16, Assigned Group Computer Lab Times
 
 Reading Week 4: Ivezic Ch. 4
 
+Class Week 4:
+* Present mini projects
+* Bayesian Stats
+
 Computer Lab Week 4:
+* Hypothesis Testing Tutorial
 * Main Project Selection and Team Formation
 
 
