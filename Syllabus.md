@@ -65,10 +65,10 @@ Reading Week 4: Ivezic Ch. 4
 
 Class Week 4:
 * Present mini projects
-* Bayesian Stats
+* More Basic Stats
 
 Computer Lab Week 4:
-* Hypothesis Testing Tutorial
-* Main Project Selection and Team Formation
+* Tutorials (Bootstrap, Hypothesis Testing)
+
 
 
