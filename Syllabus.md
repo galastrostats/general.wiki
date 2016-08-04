@@ -9,14 +9,19 @@ Lab: TBD
 
 ***
 
-Week 1: W Aug 24 Intro, Sign-Up Computer Lab Times
+Week 1: WF Aug 24/26 Intro, Sign-Up for Computer Lab Times
 
 Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_
 
-Computer Lab Week 1:
-* [Linux Tutorial](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Part I required, II+III optional
+Class Week 1:
+* Class Overview
+* Galaxies as a Population I
+* Demos
+
+Computer Lab Week 1: (* = best if you work with a partner)
+* [Linux Tutorial*](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Part I required, II+III optional
 * [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
-* [Git and GitHub Tutorial](https://github.com/galastrostats/getting-started/blob/master/Git.md)
+* [Git and GitHub Tutorial*](https://github.com/galastrostats/getting-started/blob/master/Git.md)
 * [Anaconda Setup]
 * [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [laptop version](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
 
@@ -27,10 +32,14 @@ Week 2: MWF Aug 29/31/Sep 2, Assigned Group Computer Lab Times
 Reading Week 2: Ivezic **1.6, 1.6.1-1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.4_   
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
 
+Class Week 2:
+* Galaxies as a Population II
+* Guided exploration of galaxy properties with RESOLVE, ECO, sql, and python
+* Basic Stats
+
 Computer Lab Week 2:
 * Python Tutorial 2 (Programming Basics)
 * Debug and speed up sample code
-* Guided exploration of galaxy properties with RESOLVE, ECO, sql, and python
 * Choose and start mini projects
 
 ***
@@ -39,10 +48,13 @@ Week 3: WF Sep 7/9, Assigned Group Computer Lab Times
 
 Reading Week 3: Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3.2.2, 3.3, 3.3.1-3.3.2,** 3.3.3, **3.3.4,** 3.3.5, _3.3.6-3.3.11,_ **3.4,** _3.5.*,_ **3.6, 3.6.1, 3.7** 
 
+Class Week 3:
+* More guided exploration of galaxy properties (add SDSS)
+* Presentations
+
 Computer Lab Week 3:
 * Finish and present mini projects
 * Tutorials (Monte Carlo Methods, Correlation Testing)
-* More guided exploration of galaxy properties (add SDSS)
 
 ***
 
