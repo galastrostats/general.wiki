@@ -92,9 +92,10 @@ Week 6: MWF Sep 26/28/30, Assigned Group Computer Lab Times
 Reading Week 6: Ivezic 5.5, **5.6, 5.6.1,** _5.6.2-5.6.7,_ 5.7.\*, **5.8, 5.8.1-5.8.3,** 5.8.4-5.8.5, _5.8.6,_ **5.9**, _browse all sections of Chapters 6-9_
 
 Class Week 6:
-* Work through sample projects (MCMC SED fitting analysis, PCA prediction of missing spectra)
-* Review Project Criteria
+* Step through sample projects (MCMC vs. "brute force" Bayesian SED fitting analysis, PCA prediction of missing spectra)
+* Review project criteria
+* Discuss potential team projects
 
 Computer Lab Week 6:
 * examine possible projects with team
-* create team project plan
+* create team project plan and get it approved
