@@ -14,11 +14,11 @@ Week 1: W Aug 24 Intro, Sign-Up Computer Lab Times
 Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_
 
 Computer Lab Week 1:
-* [Linux Tutorial](https://github.com/galastrostats/getting-started/blob/master/linux.md)
+* [Linux Tutorial](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Part I required, II+III optional
 * [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
 * [Git and GitHub Tutorial](https://github.com/galastrostats/getting-started/blob/master/Git.md)
-* [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md)
-* Python Tutorial 2 (Programming Basics)
+* [Anaconda Setup]
+* [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [laptop version](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
 
 ***
 
@@ -28,8 +28,7 @@ Reading Week 2: Ivezic **1.6, 1.6.1-1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
 
 Computer Lab Week 2:
-* [Remote Linux Access from Laptops -- Setup & Practice](https://github.com/galastrostats/getting-started/blob/master/Linux-laptop.md)
-* [Anaconda Installation on Laptops -- revisit Python Tutorial 1 with IPython under Anaconda](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
+* Python Tutorial 2 (Programming Basics)
 * Debug and speed up sample code
 * Guided exploration of galaxy properties with RESOLVE, ECO, sql, and python
 * Choose and start mini projects
