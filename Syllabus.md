@@ -14,8 +14,9 @@ Week 1: W Aug 24 Intro, Sign-Up Computer Lab Times
 Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_
 
 Computer Lab Week 1:
-* [Linux Tutorial (including emacs tutorial)](https://github.com/galastrostats/getting-started/blob/master/Linux-workstation.md)
-* [GitHub Tutorial](https://github.com/galastrostats/getting-started/blob/master/Git.md)
+* [Linux Tutorial](https://github.com/galastrostats/getting-started/blob/master/linux.md)
+* [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
+* [Git and GitHub Tutorial](https://github.com/galastrostats/getting-started/blob/master/Git.md)
 * [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md)
 * Python Tutorial 2 (Programming Basics)
 
