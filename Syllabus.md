@@ -61,13 +61,29 @@ Computer Lab Week 3:
 
 Week 4: MWF Sep 12/14/16, Assigned Group Computer Lab Times
 
-Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**, 4.2.7-4.2.8, **4.3, 4.3.*,** _4.4_, **4.5, 4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2
+Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**, 4.2.7-4.2.8, **4.3, 4.3.*,** _4.4_, **4.5**
 
 Class Week 4:
 * Present mini projects
 * More Basic Stats
 
 Computer Lab Week 4:
-* Tutorials (Bootstrap, Hypothesis Testing)
+* Tutorials (Chi Squared, Bootstrap)
 
-Reading Week 5: Ivezic 4.7.3-4.7.5, _4.7.6,_ 4.8, **4.8.1-4.8.2,** _4.9, 4.9.\*_, **5.1, 5.1.\*, 5.2, 5.2.1,** _5.2.2-5.2.4,_ **5.3, 5.3.\*, 5.4,** 5.4.\*, **8.11, 8.11.1-8.11.4**
+***
+
+Week 5: MWF Sep 19/21/23, Assigned Group Computer Lab Times
+
+Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.8, **4.8.1-4.8.2,** _4.9, 4.9.\*_, **5.1, 5.1.\*, 5.2, 5.2.1,** _5.2.2-5.2.4,_ **5.3, 5.3.\*, 5.4,** 5.4.\*, **8.11, 8.11.1-8.11.4**
+
+Class Week 5:
+* Bayesian Statistics
+* Histograms and Distributions
+* Selection Effects and Survival Analysis
+
+Computer Lab Week 5:
+* Tutorials (Fitting a Line, Hypothesis Testing)
+
+***
+
+Week 6: 
