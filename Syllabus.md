@@ -11,7 +11,7 @@ Lab: TBD
 
 Week 1: W Aug 24 Intro, Sign-Up Computer Lab Times
 
-Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-2, _1.5_, _1.5.1-10_
+Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_
 
 Computer Lab Week 1:
 * [Linux Tutorial (including emacs tutorial)](https://github.com/galastrostats/getting-started/blob/master/Linux-workstation.md)
@@ -23,7 +23,7 @@ Computer Lab Week 1:
 
 Week 2: MWF Aug 29/31/Sep 2, Assigned Group Computer Lab Times
 
-Reading Week 2: Ivezic **1.6, 1.6.1, 1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.4_   
+Reading Week 2: Ivezic **1.6, 1.6.1-1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.4_   
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
 
 Computer Lab Week 2:
@@ -37,7 +37,7 @@ Computer Lab Week 2:
 
 Week 3: WF Sep 7/9, Assigned Group Computer Lab Times
 
-Reading Week 3: Ivezic Ch. 3 selections
+Reading Week 3 (and 4): Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3.2.2, 3.3, 3.3.1-3.3.2,** 3.3.3, **3.3.4,** 3.3.5, _3.3.6-3.3.11,_ **3.4,** _3.5.*,_ **3.6, 3.6.1, 3.7** 
 
 Computer Lab Week 3:
 * Present Mini Projects
