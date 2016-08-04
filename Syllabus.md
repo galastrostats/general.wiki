@@ -103,14 +103,18 @@ Computer Lab Week 6:
 ***
 
 Reading for Weeks 7-14:
+
 1) as needed for team project
+
 2) each student takes one day per week to vote for abstracts on voxcharta (and one week as recorded below will choose an article to read and review in detail)
 
 Class for Weeks 7-14:
 * MW will be devoted to student 1/2-hour presentations -- each student will do one on a relevant article from voxcharta, and one on a computational method about which he/she is learning in depth
 * F will be split between useful computational tools and tricks (led by professor and TA) and discussion of top-voted articles on voxcharta for the week (led by professor)
 
-Possible computing topics may include:
+Possible "tools & tricks" topics may include:
+
+Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab times
 
 ***
 
@@ -118,7 +122,7 @@ Week 7: MWF Oct 3/5/7 + Assigned Group Computer Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
-* F Computing Topic:
+* F TT Topic:
 
 ***
 
@@ -126,7 +130,7 @@ Week 8: MWF Oct 10/12/14 + Assigned Group Computer Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
-* F Computing Topic:
+* F TT Topic:
 
 ***
 
@@ -141,7 +145,7 @@ Week 10: MWF Oct 24/26/28 + Assigned Group Computer Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
-* F Computing Topic:
+* F TT Topic:
 
 ***
 
@@ -149,7 +153,7 @@ Week 11: MWF Oct 31/Nov 2/4 + Assigned Group Computer Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
-* F Computing Topic:
+* F TT Topic:
 
 ***
 
@@ -157,7 +161,7 @@ Week 12: MWF Nov 7/9/11 + Assigned Group Computer Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
-* F Computing Topic:
+* F TT Topic:
 
 ***
 
@@ -165,7 +169,7 @@ Week 13: MWF Nov 14/16/18 + Assigned Group Computer Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
-* F Computing Topic:
+* F TT Topic:
 
 ***
 
@@ -173,9 +177,10 @@ Week 14: MWF Nov 21/23/25 + Assigned Group Computer Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
-* F Computing Topic:
+* F TT Topic:
 
 ***
 
 Week 15: M Nov 28 Final Group Presentations Begin
+
 Week 16: MW Dec 5/7 Final Group Presentations Continue
