@@ -79,11 +79,12 @@ Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.
 
 Class Week 5:
 * Bayesian Statistics
-* Histograms and Distributions                            \
-* Selection Effects, Stacking, and Survival Analysis      => luminosity and mass functions
+* Histograms and Distributions
+* Selection Effects, Stacking, and Survival Analysis
+  (applications to luminosity and mass functions)
 
 Computer Lab Week 5:
-* Tutorials (Fitting a Line, Hypothesis Testing, Stacking and Cross-Validation)
+* Tutorials (Fitting a Line, Hypothesis Testing and Cross-Validation)
 
 ***
 
