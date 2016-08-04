@@ -41,10 +41,14 @@ Reading Week 3 (and 4): Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.
 
 Computer Lab Week 3:
 * Present Mini Projects
-* Tutorials (correlations, random numbers...?)
+* Tutorials (Monte Carlo Methods, Correlations)
 * More Guided Exploration of Galaxy Properties (add SDSS, mock catalogs)
 
 ***
+
+Week 4: MWF Sep 12/14/16:
+
+Reading Week 4: Finish week 3 reading.
 
 Computer Lab Week 4:
 * Main Project Selection and Team Formation
