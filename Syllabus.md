@@ -10,9 +10,9 @@ Lab: TBD 6 hours per week (2/3 of normal "homework" time will be in lab)
 
 ***
 
-Week 1: WF Aug 24/26 Intro + Sign-Up for Computer Lab Times
+## Week 1: WF Aug 24/26 Intro + Sign-Up for Computer Lab Times
 
-Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_
+# Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_
 
 Class Week 1:
 * Class Overview
