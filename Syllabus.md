@@ -23,7 +23,7 @@ Computer Lab Week 1:
 
 Week 2: MWF Aug 29/31/Sep 2, Assigned Group Computer Lab Times
 
-Reading Week 2: Ivezic **1.6, 1.6.1, 1.6.2,** _1.6.3_, **1.7, Appendix A**   
+Reading Week 2: Ivezic **1.6, 1.6.1, 1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.4_   
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
 
 Computer Lab Week 2:
@@ -37,7 +37,7 @@ Computer Lab Week 2:
 
 Week 3: WF Sep 7/9, Assigned Group Computer Lab Times
 
-Reading Week 3: Ivezic Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.4_, Ch. 3 selections
+Reading Week 3: Ivezic Ch. 3 selections
 
 Computer Lab Week 3:
 * Present Mini Projects
