@@ -79,9 +79,8 @@ Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.
 
 Class Week 5:
 * Bayesian Statistics
-* Histograms and Distributions
-* Selection Effects, Stacking, and Survival Analysis
-  (applications to luminosity and mass functions)
+* Histograms and Distributions (applications to luminosity and mass functions)
+* Selection Effects, Stacking, and Survival Analysis (applications to luminosity and mass functions)
 
 Computer Lab Week 5:
 * Tutorials (Fitting a Line, Hypothesis Testing and Cross-Validation)
@@ -106,16 +105,14 @@ Computer Lab Week 6:
 ## Weeks 7-14 Overview
 
 Reading for Weeks 7-14:
-
-1) as needed for team project
-
-2) each student takes one day per week to vote for abstracts on voxcharta (and one week as recorded below will choose an article to read and review in detail)
+* as needed for team project
+* each student takes one day per week to vote for abstracts on voxcharta (and one week as recorded below will choose an article to read and review in detail)
 
 Class for Weeks 7-14:
 * MW will be devoted to student 1/2-hour presentations -- each student will do one on a relevant article from voxcharta, and one on a computational method about which he/she is learning in depth
 * F will be split between useful computational tools and tricks (led by professor and TA) and discussion of top-voted articles on voxcharta for the week (led by professor)
 
-Possible "tools & tricks" topics may include:
+Possible "tools & tricks" topics may include: automating interactive, writing papers with LaTeX (and spell-checking them!), using "screen", multi-threading with python...
 
 Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab times
 
