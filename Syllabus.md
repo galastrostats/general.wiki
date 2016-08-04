@@ -69,7 +69,7 @@ Class Week 4:
 * More Basic Stats
 
 Computer Lab Week 4:
-* Tutorials (Chi Squared, Bootstrap)
+* Tutorials (Interpreting Chi Squared, Bootstrapping)
 
 ***
 
