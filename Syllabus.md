@@ -1,5 +1,5 @@
 Class: MWF 10:10am-11am
-Lab: TBD
+Lab: TBD 6 hours per week (2/3 of normal "homework" time will be in lab)
 
 ### Levels of Reading Assignment
 
@@ -61,7 +61,7 @@ Computer Lab Week 3:
 
 Week 4: MWF Sep 12/14/16, Assigned Group Computer Lab Times
 
-Reading Week 4: Ivezic Ch. 4
+Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**, 4.2.7-4.2.8, **4.3, 4.3.*,** _4.4_, **4.5, 4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.5, _4.7.6,_ 4.8, **4.8.1-4.8.2,** _4.9, 4.9.*_
 
 Class Week 4:
 * Present mini projects
