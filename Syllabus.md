@@ -30,25 +30,25 @@ Computer Lab Week 2:
 * [Remote Linux Access from Laptops -- Setup & Practice](https://github.com/galastrostats/getting-started/blob/master/Linux-laptop.md)
 * [Anaconda Installation on Laptops -- revisit Python Tutorial 1 with IPython under Anaconda](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
 * Debug and speed up sample code
-* Guided Exploration of Galaxy Properties with RESOLVE, ECO, sql, and python
-* Mini Projects
+* Guided exploration of galaxy properties with RESOLVE, ECO, sql, and python
+* Choose and start mini projects
 
 ***
 
 Week 3: WF Sep 7/9, Assigned Group Computer Lab Times
 
-Reading Week 3 (and 4): Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3.2.2, 3.3, 3.3.1-3.3.2,** 3.3.3, **3.3.4,** 3.3.5, _3.3.6-3.3.11,_ **3.4,** _3.5.*,_ **3.6, 3.6.1, 3.7** 
+Reading Week 3: Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3.2.2, 3.3, 3.3.1-3.3.2,** 3.3.3, **3.3.4,** 3.3.5, _3.3.6-3.3.11,_ **3.4,** _3.5.*,_ **3.6, 3.6.1, 3.7** 
 
 Computer Lab Week 3:
-* Present Mini Projects
-* Tutorials (Monte Carlo Methods, Correlations)
-* More Guided Exploration of Galaxy Properties (add SDSS, mock catalogs)
+* Finish and present mini projects
+* Tutorials (Monte Carlo Methods, Correlation Testing)
+* More guided exploration of galaxy properties (add SDSS)
 
 ***
 
 Week 4: MWF Sep 12/14/16:
 
-Reading Week 4: Finish week 3 reading.
+Reading Week 4: Ivezic Ch. 4
 
 Computer Lab Week 4:
 * Main Project Selection and Team Formation
