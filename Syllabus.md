@@ -28,7 +28,7 @@ Computer Lab Week 1: (* = best if you work with a partner)
 
 ***
 
-## Week 2: MWF Aug 29/31/Sep 2 + Assigned Group Computer Lab Times
+## Week 2: MWF Aug 29/31/Sep 2 + Assigned Lab Times
 
 Reading Week 2: Ivezic **1.6, 1.6.1-1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2, _2.1.1_, 2.1.2, **2.2**, _2.3-2.4_   
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
@@ -45,7 +45,7 @@ Computer Lab Week 2:
 
 ***
 
-## Week 3: WF Sep 7/9 + Assigned Group Computer Lab Times
+## Week 3: WF Sep 7/9 + Assigned Lab Times
 
 Reading Week 3: Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3.2.2, 3.3, 3.3.1-3.3.2,** 3.3.3, **3.3.4,** 3.3.5, _3.3.6-3.3.11,_ **3.4,** _3.5.*,_ **3.6, 3.6.1, 3.7** 
 
@@ -60,7 +60,7 @@ Computer Lab Week 3:
 
 ***
 
-## Week 4: MWF Sep 12/14/16 + Assigned Group Computer Lab Times
+## Week 4: MWF Sep 12/14/16 + Assigned Lab Times
 
 Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**, 4.2.7-4.2.8, **4.3, 4.3.*,** _4.4_, **4.5**
 
@@ -73,7 +73,7 @@ Computer Lab Week 4:
 
 ***
 
-## Week 5: MWF Sep 19/21/23 + Assigned Group Computer Lab Times
+## Week 5: MWF Sep 19/21/23 + Assigned Lab Times
 
 Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.8, **4.8.1-4.8.2,** _4.9, 4.9.\*_, **5.1, 5.1.\*, 5.2, 5.2.1,** _5.2.2-5.2.4,_ **5.3, 5.3.\*, 5.4,** 5.4.\*, **8.11, 8.11.1-8.11.4**
 
@@ -87,7 +87,7 @@ Computer Lab Week 5:
 
 ***
 
-## Week 6: MWF Sep 26/28/30 + Assigned Group Computer Lab Times
+## Week 6: MWF Sep 26/28/30 + Assigned Lab Times
 
 Reading Week 6: Ivezic 5.5, **5.6, 5.6.1,** _5.6.2-5.6.7,_ 5.7.\*, **5.8, 5.8.1-5.8.3,** 5.8.4-5.8.5, _5.8.6,_ **5.9**, _browse all sections of Chapters 6-9_
 
@@ -97,8 +97,8 @@ Class Week 6:
 * Discuss potential team projects
 
 Computer Lab Week 6:
-* examine possible projects with team
-* create team project plan and get it approved
+* Examine possible projects with team
+* Write up team project plan using form provided and get it approved
 
 ***
 
@@ -106,7 +106,7 @@ Computer Lab Week 6:
 
 Reading for Weeks 7-14:
 * as needed for team project
-* each student takes one day per week to vote for abstracts on voxcharta (and one week as recorded below will choose an article to read and review in detail)
+* each student takes one day per week (different from others in their team) to vote for abstracts on voxcharta, and in one week as recorded below s/he will choose an article to read and review in detail
 
 Class for Weeks 7-14:
 * MW will be devoted to student 1/2-hour presentations -- each student will do one on a relevant article from voxcharta, and one on a computational method about which he/she is learning in depth
@@ -118,7 +118,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ***
 
-## Week 7: MWF Oct 3/5/7 + Assigned Group Computer Lab Times
+## Week 7: MWF Oct 3/5/7 + Assigned Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
@@ -126,7 +126,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ***
 
-## Week 8: MWF Oct 10/12/14 + Assigned Group Computer Lab Times
+## Week 8: MWF Oct 10/12/14 + Assigned Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
@@ -134,22 +134,14 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ***
 
-## Week 9: MW Oct 17/19 + Assigned Group Computer Lab Times
+## Week 9: MW Oct 17/19 + Assigned Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
 
 ***
 
-## Week 10: MWF Oct 24/26/28 + Assigned Group Computer Lab Times
-
-* M Student Presenters:
-* W Student Presenters:
-* F TT Topic:
-
-***
-
-## Week 11: MWF Oct 31/Nov 2/4 + Assigned Group Computer Lab Times
+## Week 10: MWF Oct 24/26/28 + Assigned Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
@@ -157,7 +149,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ***
 
-## Week 12: MWF Nov 7/9/11 + Assigned Group Computer Lab Times
+## Week 11: MWF Oct 31/Nov 2/4 + Assigned Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
@@ -165,7 +157,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ***
 
-## Week 13: MWF Nov 14/16/18 + Assigned Group Computer Lab Times
+## Week 12: MWF Nov 7/9/11 + Assigned Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
@@ -173,7 +165,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ***
 
-## Week 14: MWF Nov 21/23/25 + Assigned Group Computer Lab Times
+## Week 13: MWF Nov 14/16/18 + Assigned Lab Times
 
 * M Student Presenters:
 * W Student Presenters:
@@ -181,6 +173,14 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ***
 
-## Week 15: M Nov 28 Final Group Presentations Begin
+## Week 14: MWF Nov 21/23/25 + Assigned Lab Times
 
-## Week 16: MW Dec 5/7 Final Group Presentations Continue
+* M Student Presenters:
+* W Student Presenters:
+* F TT Topic:
+
+***
+
+## Week 15: M Nov 28 Final Team Presentations Begin
+
+## Week 16: MW Dec 5/7 Final Team Presentations Continue
