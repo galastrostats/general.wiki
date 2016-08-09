@@ -1,6 +1,6 @@
-Class: MWF 10:10am-11am
+Class: MWF 10:10am-11am Chapman 235
 
-Lab: TBD 6 hours per week (2/3 of normal "homework" time will be in lab)
+Lab: TBD 6 hours per week (2/3 of normal "homework" time will be in lab) Chapman 134
 
 ### Levels of Reading Assignment
 
