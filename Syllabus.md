@@ -184,3 +184,5 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 ## Week 15: M Nov 28 Final Team Presentations Begin
 
 ## Week 16: MW Dec 5/7 Final Team Presentations Continue
+
+## Final Exam: Friday December 16th 8am
