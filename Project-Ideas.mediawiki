@@ -3,7 +3,7 @@
 *  compare methods for at least one analysis step, one method per team member
 *  employ Bayesian methods at some point
 *  employ cross validation at some point
-*  consider one or more "real data" issues -- errors, outliers, limits, or missing data
+*  address one or more "real data" issues -- errors, outliers, limits, or missing data
 *  demonstrate good data display strategies in the final ipython notebook
 
 <b>A few possibilities:</b>
