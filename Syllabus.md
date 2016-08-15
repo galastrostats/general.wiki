@@ -94,6 +94,7 @@ Class Week 6:
 * Step through sample projects (MCMC vs. "brute force" Bayesian SED fitting analysis, PCA prediction of missing spectra)
 * Review project criteria
 * Discuss potential team projects
+* Receive take-home midterm challenge
 
 Computer Lab Week 6:
 * Examine possible projects with team
@@ -108,10 +109,10 @@ Reading for Weeks 7-14:
 * each student takes one day per week (different from others in their team) to vote for abstracts on voxcharta, and in one week as recorded below s/he will choose an article to read and review in detail
 
 Class for Weeks 7-14:
-* MW will be devoted to student 1/2-hour presentations -- each student will do one on a relevant article from voxcharta, and one on a computational method about which he/she is learning in depth
-* F will be split between useful computational tools and tricks (led by professor and TA) and discussion of top-voted articles on voxcharta for the week (led by professor)
+* two days will be devoted to student 1/2-hour presentations -- each student will do one on a relevant article from voxcharta, and one on a computational method about which he/she is learning in depth
+* one day will be split between useful computational tools and tricks (led by professor and TA) and discussion of top-voted articles on voxcharta for the week (led by professor)
 
-Possible "tools & tricks" topics may include: automating interactive, writing papers with LaTeX (and spell-checking them!), using "screen", multi-threading with python...
+Possible "tools & tricks" topics may include: automating interactive computing, writing papers with LaTeX (and spell-checking them!), using "screen", multi-threading with python...
 
 Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab times
 
@@ -119,9 +120,9 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ## Week 7: MWF Oct 3/5/7 + Assigned Lab Times
 
-* M Student Presenters:
+* M Midterms Due; TT Topic:
 * W Student Presenters:
-* F TT Topic:
+* F Student Presenters:
 
 ***
 
