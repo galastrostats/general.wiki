@@ -108,9 +108,9 @@ Reading for Weeks 7-14:
 * as needed for team project
 * each student takes one day per week (different from others in their team) to vote for abstracts on voxcharta, and in one week as recorded below s/he will choose an article to read and review in detail
 
-Class for Weeks 7-14:
+Class pattern for Weeks 7-14:
 * two days will be devoted to student 1/2-hour presentations -- each student will do one on a relevant article from voxcharta, and one on a computational method about which he/she is learning in depth
-* one day will be split between useful computational tools and tricks (led by professor and TA) and discussion of top-voted articles on voxcharta for the week (led by professor)
+* one day will usually be split between useful computational tools and tricks (led by professor and TA) and discussion of top-voted articles on voxcharta for the week (led by professor)
 
 Possible "tools & tricks" topics may include: automating interactive computing, writing papers with LaTeX (and spell-checking them!), using "screen", multi-threading with python...
 
@@ -120,7 +120,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 ## Week 7: MWF Oct 3/5/7 + Assigned Lab Times
 
-* M Midterms Due; TT Topic:
+* M Finish take-home midterm challenge in class
 * W Student Presenters:
 * F Student Presenters:
 
@@ -130,7 +130,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F TT Topic:
+* F VoxCharta/TT Topic:
 
 ***
 
@@ -145,7 +145,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F TT Topic:
+* F VoxCharta/TT Topic:
 
 ***
 
@@ -153,7 +153,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F TT Topic:
+* F VoxCharta/TT Topic:
 
 ***
 
@@ -161,7 +161,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F TT Topic:
+* F VoxCharta/TT Topic:
 
 ***
 
@@ -169,7 +169,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F TT Topic:
+* F VoxCharta/TT Topic:
 
 ***
 
@@ -177,7 +177,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F TT Topic:
+* VoxCharta/F TT Topic:
 
 ***
 
