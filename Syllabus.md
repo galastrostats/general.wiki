@@ -38,7 +38,7 @@ Class Week 2:
 * Basic Stats
 
 Computer Lab Week 2:
-* Python Tutorial 2 (Programming Basics)
+* [Python Tutorial 2 (Programming Basics)](https://github.com/galastrostats/getting-started/blob/master/python-tutorial.md)
 * Debug and speed up sample code
 * Choose and start mini projects
 
