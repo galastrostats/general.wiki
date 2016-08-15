@@ -23,7 +23,6 @@ Computer Lab Week 1: (* = best if you work with a partner)
 * [Linux Tutorial*](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Part I required, II+III optional
 * [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
 * [Git and GitHub Tutorial*](https://github.com/galastrostats/getting-started/blob/master/Git.md)
-* [Anaconda Setup]
 * [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [laptop version](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
 
 ***
