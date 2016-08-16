@@ -20,7 +20,7 @@ Class Week 1:
 * Demos
 
 Computer Lab Week 1: (** = best if you work with a partner)
-* [Perform Git Installation](https://github.com/galastrostats/getting-started/blob/master/advance_prep.md)
+* [Advance Prep](https://github.com/galastrostats/getting-started/blob/master/advance_prep.md)
 * [Linux Tutorial**](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Parts I+III required, II optional
 * [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
 * [Git and GitHub Tutorial**](https://github.com/galastrostats/getting-started/blob/master/Git.md)
