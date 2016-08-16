@@ -1,6 +1,6 @@
 Class: MWF 10:10am-11am Chapman 235
 
-Lab: TBD 6 hours per week (2/3 of normal "homework" time will be in lab) Chapman 134
+Lab: 6 hours per week (2/3 of normal "homework" time will be in lab) Chapman 134
 
 ### Levels of Reading Assignment
 
@@ -12,18 +12,18 @@ Lab: TBD 6 hours per week (2/3 of normal "homework" time will be in lab) Chapman
 
 ## Week 1: WF Aug 24/26 Intro + Sign-Up for Computer Lab Times
 
-Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_
+Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_  [note use of * = “all” as in linux]
 
 Class Week 1:
 * Class Overview
 * Galaxies as a Population I
 * Demos
 
-Computer Lab Week 1: (* = best if you work with a partner)
-* [Linux Tutorial*](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Part I required, II+III optional
+Computer Lab Week 1: (** = best if you work with a partner)
+* [Linux Tutorial*](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Parts I+III required, II optional
 * [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
 * [Git and GitHub Tutorial*](https://github.com/galastrostats/getting-started/blob/master/Git.md)
-* [Python Tutorial 1 under Linux (Data Analysis Basics with IPython)](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [laptop version](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
+* (if needed:) Python Tutorial 1 (data analysis basics) [for Linux](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [for laptop (Mac/Windows)](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
 
 ***
 
@@ -38,7 +38,7 @@ Class Week 2:
 * Basic Stats
 
 Computer Lab Week 2:
-* [Python Tutorial 2 (Programming Basics)](https://github.com/galastrostats/getting-started/blob/master/python-tutorial.md)
+* [Python Tutorial 2 (programming basics)](https://github.com/galastrostats/getting-started/blob/master/python-tutorial.md)
 * [Debug and speed up sample code](https://github.com/galastrostats/getting-started/blob/master/Debugging.md)
 * Choose and start mini projects
 
