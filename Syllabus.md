@@ -20,10 +20,10 @@ Class Week 1:
 * Demos
 
 Computer Lab Week 1: (** = best if you work with a partner)
-* [Linux Tutorial*](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Parts I+III required, II optional
+* [Linux Tutorial**](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Parts I+III required, II optional
 * [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
-* [Git and GitHub Tutorial*](https://github.com/galastrostats/getting-started/blob/master/Git.md)
-* (if needed:) Python Tutorial 1 (data analysis basics) [for Linux](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [for laptop (Mac/Windows)](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
+* [Git and GitHub Tutorial**](https://github.com/galastrostats/getting-started/blob/master/Git.md)
+* Python Tutorial 1 (data analysis basics) [for Linux](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [for laptop (Mac/Windows)](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
 
 ***
 
@@ -79,7 +79,7 @@ Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.
 Class Week 5:
 * Bayesian Statistics
 * Histograms and Distributions (applications to luminosity and mass functions)
-* Selection Effects, Stacking, and Survival Analysis (applications to luminosity and mass functions)
+* Selection Effects, Stacking, Survival Analysis (applications to luminosity and mass functions)
 
 Computer Lab Week 5:
 * Tutorials (Fitting a Line, Hypothesis Testing and Cross-Validation)
@@ -91,7 +91,7 @@ Computer Lab Week 5:
 Reading Week 6: Ivezic 5.5, **5.6, 5.6.1,** _5.6.2-5.6.7,_ 5.7.\*, **5.8, 5.8.1-5.8.3,** 5.8.4-5.8.5, _5.8.6,_ **5.9**, _browse all sections of Chapters 6-9_
 
 Class Week 6:
-* Step through sample projects (MCMC vs. "brute force" Bayesian SED fitting analysis, PCA prediction of missing spectra)
+* Step through sample projects (MCMC vs. "brute force" Bayesian fitting, PCA analysis of spectra)
 * Review project criteria
 * Discuss potential team projects
 * Receive take-home midterm challenge
@@ -106,15 +106,13 @@ Computer Lab Week 6:
 
 Reading for Weeks 7-14:
 * as needed for team project
-* each student takes one day per week (different from others in their team) to vote for abstracts on voxcharta, and in one week as recorded below s/he will choose an article to read and review in detail
+* VoxCharta abstracts and voting, each student one day per week
 
 Class pattern for Weeks 7-14:
-* two days will be devoted to student 1/2-hour presentations -- each student will do one on a relevant article from voxcharta, and one on a computational method about which he/she is learning in depth
-* one day will usually be split between useful computational tools and tricks (led by professor and TA) and discussion of top-voted articles on voxcharta for the week (led by professor)
+* two days for student half-hour presentations (astrophysics articles and computational methods)
+* one day split between computational tools and tricks and VoxCharta discussion
 
-Possible "tools & tricks" topics may include: automating interactive computing, writing papers with LaTeX (and spell-checking them!), using "screen", multi-threading with python...
-
-Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab times
+Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group computer lab times
 
 ***
 
@@ -130,7 +128,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta/TT Topic:
+* F VoxCharta + TT Topic: advanced ipython notebook tools (tunneling, exporting to LaTeX, jupyter/ipython conversion)
 
 ***
 
@@ -145,7 +143,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta/TT Topic:
+* F VoxCharta + TT Topic: advanced linux tools (screen, fg/bg, top, ps and top, aliases, wc, which, grep, locate, etc.)
 
 ***
 
@@ -153,7 +151,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta/TT Topic:
+* F VoxCharta + TT Topic: data analysis with pandas
 
 ***
 
@@ -161,7 +159,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta/TT Topic:
+* F VoxCharta + TT Topic: visualization with seaborn
 
 ***
 
@@ -169,7 +167,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta/TT Topic:
+* F VoxCharta + TT Topic: automating OS and code interactions with pexpect
 
 ***
 
@@ -177,7 +175,7 @@ Computer Lab for Weeks 7-14: 6 hours per week at assigned group computer lab tim
 
 * M Student Presenters:
 * W Student Presenters:
-* VoxCharta/F TT Topic:
+* F VoxCharta + TT Topic: python multi-threading
 
 ***
 
