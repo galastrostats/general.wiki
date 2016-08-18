@@ -20,13 +20,13 @@ Class Week 1:
 * Demos
 
 Computer Lab Week 1: (** = best if you work with a partner)
-* [Advance Prep](https://github.com/galastrostats/getting-started/blob/master/advance_prep.md)
-* Work on one of the [linux machines for this class](https://github.com/galastrostats/getting-started/blob/master/class-specific.md) in Chapman 134.
-* [Linux Tutorial**](https://github.com/galastrostats/getting-started/blob/master/linux.md) - Parts I+III required, II optional
-* After completing the linux tutorial, create a directory for all your class work in /afs/cas.unc.edu/classes/fall2016/astr_703_001/onyen where "onyen" is your onyen.
-* [Vi Tutorial](https://github.com/galastrostats/getting-started/blob/master/vi.md)
-* [Git and GitHub Tutorial**](https://github.com/galastrostats/getting-started/blob/master/git-tutorial/00-contents.md)
-* Python Tutorial 1 (data analysis basics) [for Linux](https://github.com/galastrostats/getting-started/blob/master/Python-linux.md) and [for laptop (Mac/Windows)](https://github.com/galastrostats/getting-started/blob/master/Python-laptop.md)
+* [Advance Prep](https://github.com/galastrostats/general/blob/master/advance-preparation.md)
+* Work on one of the [linux machines for this class](https://github.com/galastrostats/general/blob/master/class-specific.md) in Chapman 134.
+* [Linux Tutorial**](https://github.com/galastrostats/general/blob/master/linux.md) - Parts I+III required, II optional
+* After completing the linux tutorial, create a directory for all your class work in `/afs/cas.unc.edu/classes/fall2016/astr_703_001/onyen` where "onyen" is your onyen.
+* [Vi Tutorial](https://github.com/galastrostats/general/blob/master/vi.md)
+* [Git and GitHub Tutorial**](https://github.com/galastrostats/general/blob/master/git-tutorial/00-contents.md)
+* Python Tutorial 1 (data analysis basics) [for Linux](https://github.com/galastrostats/general/blob/master/python-linux.md) and [for laptop (Mac/Windows)](https://github.com/galastrostats/general/blob/master/python-laptop.md)
 
 ***
 
@@ -41,8 +41,8 @@ Class Week 2:
 * Basic Stats
 
 Computer Lab Week 2:
-* [Python Tutorial 2 (programming basics)](https://github.com/galastrostats/getting-started/blob/master/python-tutorial.md)
-* [Debug and speed up sample code](https://github.com/galastrostats/getting-started/blob/master/Debugging.md)
+* [Python Tutorial 2 (programming basics)](https://github.com/galastrostats/general/blob/master/python-tutorial.md)
+* [Debug and speed up sample code](https://github.com/galastrostats/general/blob/master/debugging.md)
 * Choose and start mini projects
 
 ***
