@@ -23,7 +23,7 @@ Computer Lab Week 1: (** = best if you work with a partner)
 * [Advance Prep](https://github.com/galastrostats/general/blob/master/advance-preparation.md)
 * Work on one of the [linux machines for this class](https://github.com/galastrostats/general/blob/master/class-specific.md) in Chapman 134.
 * [Linux Tutorial**](https://github.com/galastrostats/general/blob/master/linux.md) - Parts I+III required, II optional
-* After completing the linux tutorial, create a directory for all your class work: `/afs/cas.unc.edu/classes/fall2016/astr_703_001/onyen` where "onyen" is your onyen.
+* After completing the linux tutorial, create a directory for all your class work: `/afs/cas.unc.edu/classes/fall2016/astr_703_001/onyen` where "onyen" is your onyen. Do the next three tutorials from inside that directory.
 * [Vi Tutorial](https://github.com/galastrostats/general/blob/master/vi.md)
 * [Git and GitHub Tutorial**](https://github.com/galastrostats/general/blob/master/git-tutorial/00-contents.md)
 * Python Tutorial 1 (data analysis basics) [for Linux](https://github.com/galastrostats/general/blob/master/python-linux.md) and [for laptop (Mac/Windows)](https://github.com/galastrostats/general/blob/master/python-laptop.md)
