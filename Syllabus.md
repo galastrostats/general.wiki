@@ -131,7 +131,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta + TT Topic: advanced ipython notebook tools (tunneling, exporting to LaTeX, jupyter/ipython conversion)
+* F VoxCharta + TT Topic: use of jupyter notebooks (tunneling, exporting to LaTeX, jupyter/ipython notebook conversion)
 
 ***
 
