@@ -1,6 +1,6 @@
-[Full Syllabus (original version)](https://github.com/galastrostats/general/blob/master/syllabus_galastrostats_2016.v1.pdf)
+# [Full Syllabus (original version)](https://github.com/galastrostats/general/blob/master/syllabus_galastrostats_2016.v1.pdf)
 
-Calendar (subject to change)
+# Calendar (subject to change)
 
 ### Levels of Reading Assignment
 
