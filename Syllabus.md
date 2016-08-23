@@ -42,7 +42,8 @@ Class Week 2:
 
 Computer Lab Week 2:
 * [Python Tutorial 2 (programming basics)](https://github.com/galastrostats/general/blob/master/python-tutorial.md)
-* Debug and speed up sample code <!--- (https://github.com/galastrostats/general/blob/master/debugging.md) -->
+* Debug and speed up sample code 
+<!--- (https://github.com/galastrostats/general/blob/master/debugging.md) -->
 * Choose and start mini projects
 
 ***
