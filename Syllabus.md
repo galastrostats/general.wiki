@@ -1,6 +1,6 @@
-Class: MWF 10:10am-11am Chapman 235
+[Full Syllabus (original version)](https://github.com/galastrostats/general/blob/master/syllabus_galastrostats_2016.v1.pdf)
 
-Lab: 6 hours per week (2/3 of normal "homework" time will be in lab) Chapman 134
+Calendar (subject to change)
 
 ### Levels of Reading Assignment
 
