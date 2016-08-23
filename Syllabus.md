@@ -26,7 +26,7 @@ Computer Lab Week 1: (** = best if you work with a partner)
 * After completing the linux tutorial, create a directory for all your class work: `/afs/cas.unc.edu/classes/fall2016/astr_703_001/onyen` where "onyen" is your onyen. Do the next three tutorials from inside that directory.
 * [Vi Tutorial](https://github.com/galastrostats/general/blob/master/vi.md)
 * [Git and GitHub Tutorial**](https://github.com/galastrostats/general/blob/master/git-tutorial/00-contents.md)
-* Python Tutorial 1 (data analysis basics) [for Linux](https://github.com/galastrostats/general/blob/master/python-linux.md) and [for laptop (Mac/Windows)](https://github.com/galastrostats/general/blob/master/python-laptop.md)
+* [Python Tutorial 1 (data analysis basics)](https://github.com/galastrostats/general/blob/master/python-data-analysis.md)
 
 ***
 
