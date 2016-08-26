@@ -16,7 +16,7 @@ Reading Week 1: Ivezic 1.1, 1.2, _1.3_, 1.4, 1.4.1-1.4.2, _1.5_, _1.5.*_  [note 
 
 Class Week 1:
 * Class Overview
-* Galaxies as a Population I
+* Galaxies as a Population I in [pdf](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationI.pdf) or [pptx](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationI.pptx)
 * Demos
 
 Computer Lab Week 1: (** = best if you work with a partner)
