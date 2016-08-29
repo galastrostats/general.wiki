@@ -8,9 +8,8 @@
 * Plain Text = Skim for awareness
 * _Italics_ = Note for future reference (read titles only or enough text to understand titles)
 
-***
-
 ### Remember codes to make all the Ivezic text figures are hosted at [astroml.org](http://www.astroml.org/)
+***
 
 ## Week 1: WF Aug 24/26 Intro + Sign-Up for Computer Lab Times
 
