@@ -10,7 +10,7 @@
 
 ***
 
-### Remember codes to make all the Ivezic text figures are available at [astroml.org](http://www.astroml.org/)
+### Remember codes to make all the Ivezic text figures are hosted at [astroml.org](http://www.astroml.org/)
 
 ## Week 1: WF Aug 24/26 Intro + Sign-Up for Computer Lab Times
 
