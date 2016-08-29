@@ -38,11 +38,12 @@ Reading Week 2: Ivezic **1.6, 1.6.1-1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2
 Class Week 2:
 * Galaxies as a Population II
 * Guided exploration of galaxy properties with RESOLVE, ECO, sql, and python
-* Basic Stats
+* [Basic Stats](https://github.com/galastrostats/general/blob/master/BasicStatsI.pdf)
 
 Computer Lab Week 2:
 * [Python Tutorial 2 (programming basics)](https://github.com/galastrostats/general/blob/master/python-tutorial.md)
-* Debug and speed up sample code
+* Work through hands-on parts of the reading (esp. Appendix A and Figs. 1.9-1.12) in the lab
+* Debug and speed up [template code](https://github.com/galastrostats/general/blob/master/templatecode.py) consulting this [Programming Best Practices](https://github.com/galastrostats/general/blob/master/bestpractices.md) reference sheet
 * Choose and start mini projects
 
 ***
