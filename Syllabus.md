@@ -45,7 +45,7 @@ Computer Lab Week 2:
 * [Python Tutorial 2 (programming basics)](https://github.com/galastrostats/general/blob/master/python-tutorial.md)
 * Work through hands-on parts of the reading (esp. Appendix A and Figs. 1.9-1.12) in the lab
 * Debug and speed up this [template code](https://github.com/galastrostats/general/blob/master/templatecode.py), consulting these [Programming Best Practices](https://github.com/galastrostats/general/blob/master/bestpractices.md)
-* Choose and start mini projects
+* Choose and start mini projects -- To see an example mini-project, use the [jupyter notebook quickstart instructions](http://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/) to examine this [sample jupyter notebook](https://github.com/galastrostats/general/blob/master/ExploreRESOLVEandECO.ipynb), which you can run with this [one of the input data file](https://github.com/galastrostats/general/blob/master/ECO_DR1_subset.csv) provided. If you run the note (you figure out how to re-make the other one!).
 
 ***
 
