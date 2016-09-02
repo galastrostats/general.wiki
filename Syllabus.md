@@ -37,7 +37,7 @@ Reading Week 2: Ivezic **1.6, 1.6.1-1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
 
 Class Week 2:
-* Galaxies as a Population II
+* [Galaxies as a Population II](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationI.pdf)
 * Guided exploration of galaxy properties with RESOLVE, ECO, sql, and python
 * [Basic Stats](https://github.com/galastrostats/general/blob/master/BasicStatsI.pdf)
 
