@@ -55,7 +55,7 @@ Reading Week 3: Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3
 
 Class Week 3:
 * Galaxies as a Population III
-* More guided exploration of galaxy properties (add SDSS)
+* More guided exploration of galaxy properties (add SDSS) -- use this [jupyter notebook](https://github.com/galastrostats/general/blob/master/Explore_BlueES0s_withECOandSDSS.ipynb) and this [input file](https://github.com/galastrostats/general/blob/master/ECO_DR1_withradec.csv)
 * More Basic Stats: [Correlation Testing](https://github.com/galastrostats/general/blob/master/BasicStatsII.pdf) with [Demo-Tutorial](https://github.com/galastrostats/general/blob/master/correlation-test-demo-tutorial.py)
 
 Computer Lab Week 3:
