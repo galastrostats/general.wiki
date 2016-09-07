@@ -59,7 +59,7 @@ Class Week 3:
 * More Basic Stats: [Correlation Testing](https://github.com/galastrostats/general/blob/master/BasicStatsII.pdf) with [Demo-Tutorial](https://github.com/galastrostats/general/blob/master/correlation-test-demo-tutorial.py)
 
 Computer Lab Week 3:
-* Tutorial (Monte Carlo Methods)
+* Tutorial ([Monte Carlo Methods](https://github.com/galastrostats/MonteCarloTutorial/blob/master/MonteCarloMethodsTutorial.md))
 * Finish mini projects
 
 ***
