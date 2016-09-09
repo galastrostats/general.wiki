@@ -54,7 +54,7 @@ Computer Lab Week 2:
 Reading Week 3: Ivezic Ch. **3, 3.1.1,** 3.1.2, **3.1.3-3.1.4, 3.2**, 3.2.1, **3.2.2, 3.3, 3.3.1-3.3.2,** 3.3.3, **3.3.4,** 3.3.5, _3.3.6-3.3.11,_ **3.4,** _3.5.*,_ **3.6, 3.6.1, 3.7** 
 
 Class Week 3:
-* Galaxies as a Population III
+* [Galaxies as a Population III](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationIII.pdf)
 * More guided exploration of galaxy properties (add SDSS) -- use this [jupyter notebook](https://github.com/galastrostats/general/blob/master/Explore_BlueES0s_withECOandSDSS.ipynb) and this [input file](https://github.com/galastrostats/general/blob/master/ECO_DR1_withradec.csv)
 * [Basic Stats II](https://github.com/galastrostats/general/blob/master/BasicStatsII.pdf) with [Correlation Test Demo-Tutorial](https://github.com/galastrostats/general/blob/master/correlation-test-demo-tutorial.py) using this [input file](https://github.com/galastrostats/general/blob/master/anscombe.txt)
 
@@ -69,6 +69,7 @@ Computer Lab Week 3:
 Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**, 4.2.7-4.2.8, **4.3, 4.3.*,** _4.4_, **4.5**
 
 Class Week 4:
+* Galaxies as a Population IV
 * More Basic Stats
 * Present mini projects
 
