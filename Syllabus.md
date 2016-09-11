@@ -70,8 +70,8 @@ Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**
 
 Class Week 4:
 * Galaxies as a Population IV
-* More Basic Stats
 * Present mini projects
+* More Basic Stats
 
 Computer Lab Week 4:
 * Tutorials ([Interpreting Chi Squared](https://github.com/galastrostats/general/blob/master/InterpretingChi2.md), Bootstrapping)
