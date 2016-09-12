@@ -74,7 +74,7 @@ Class Week 4:
 * More Basic Stats
 
 Computer Lab Week 4:
-* Tutorials ([Interpreting Chi Squared](https://github.com/galastrostats/general/blob/master/InterpretingChi2.md), Bootstrapping)
+* Tutorials ([Interpreting Chi Squared](https://github.com/galastrostats/general/blob/master/InterpretingChi2.md), [Bootstrapping](https://github.com/galastrostats/general/blob/master/bootstrap.md))
 
 ***
 
