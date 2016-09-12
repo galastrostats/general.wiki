@@ -37,7 +37,7 @@ Reading Week 2: Ivezic **1.6, 1.6.1-1.6.2,** _1.6.3_, **1.7, Appendix A**, Ch. 2
 [Actually download the code to make Figs. 1.9-1.12 on your machine, and look at the code!]
 
 Class Week 2:
-* [Galaxies as a Population II](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationI.pdf)
+* [Galaxies as a Population II](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationII.pdf)
 * Guided exploration of galaxy properties with RESOLVE, ECO, sql, and python
 * [Basic Stats](https://github.com/galastrostats/general/blob/master/BasicStatsI.pdf)
 
@@ -69,8 +69,8 @@ Computer Lab Week 3:
 Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**, 4.2.7-4.2.8, **4.3, 4.3.*,** _4.4_, **4.5**
 
 Class Week 4:
-* Galaxies as a Population IV
-* Present mini projects
+* [Galaxies as a Population IV](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationIV.pdf)
+* Present mini projects: put in your personal class space on afs (`/afs/cas.unc.edu/classes/fall2016/astr_703_001/onyen`) along with any necessary input files, and email Rohan with the filenames/paths; be prepared to briefly present, stating the question asked, data used, results obtained, and coding idea raided from the textbook
 * More Basic Stats
 
 Computer Lab Week 4:
