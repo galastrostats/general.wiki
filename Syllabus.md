@@ -71,7 +71,7 @@ Reading Week 4: Ivezic Ch. **4, 4.1, 4.2, 4.2.1-4.2.3,** 4.2.4-4.2.5, **4.2.6,**
 Class Week 4:
 * [Galaxies as a Population IV](https://github.com/galastrostats/general/blob/master/GalaxiesasaPopulationIV.pdf)
 * Present mini projects: put in your personal class space on afs (`/afs/cas.unc.edu/classes/fall2016/astr_703_001/onyen`) along with any necessary input files, and email Rohan with the filenames/paths; be prepared to briefly present, stating the question asked, data used, results obtained, and coding idea raided from the textbook
-* More Basic Stats
+* [Basic Stats III](https://github.com/galastrostats/general/blob/master/BasicStatsIII.pdf)
 
 Computer Lab Week 4:
 * Tutorials ([Interpreting Chi Squared](https://github.com/galastrostats/general/blob/master/InterpretingChi2.md), [Bootstrapping](https://github.com/galastrostats/general/blob/master/bootstrap.md))
