@@ -83,12 +83,12 @@ Computer Lab Week 4:
 Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.8, **4.8.1-4.8.2,** _4.9, 4.9.\*_, **5.1, 5.1.\*, 5.2, 5.2.1,** _5.2.2-5.2.4,_ **5.3, 5.3.\*, 5.4,** 5.4.\*, **8.11, 8.11.1-8.11.4**
 
 Class Week 5:
-* Bayesian Statistics
+* [Basic Stats III continued](https://github.com/galastrostats/general/blob/master/BasicStatsIIIb.pdf)
 * Histograms and Distributions (applications to luminosity and mass functions)
 * Selection Effects, Stacking, Survival Analysis (applications to luminosity and mass functions)
 
 Computer Lab Week 5:
-* Tutorials (Fitting a Line, Hypothesis Testing and Cross-Validation)
+* Tutorials (Model Fitting: Frequentist and Bayesian Approaches; Histograms, Hypothesis Testing, and Cross-Validation)
 
 ***
 
