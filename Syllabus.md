@@ -84,7 +84,7 @@ Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.
 
 Class Week 5:
 * [Basic Stats III continued](https://github.com/galastrostats/general/blob/master/BasicStatsIIIb.pdf)
-* Histograms and Distributions (applications to luminosity and mass functions)
+* Go over labs completed in prior weeks
 * Selection Effects, Stacking, Survival Analysis (applications to luminosity and mass functions)
 
 Computer Lab Week 5:
