@@ -88,7 +88,7 @@ Class Week 5:
 * Selection Effects, Stacking, Survival Analysis (applications to luminosity and mass functions)
 
 Computer Lab Week 5:
-* Tutorials (Model Fitting: Frequentist and Bayesian Approaches; Histograms, Hypothesis Testing, and Cross-Validation)
+* Tutorials ([Model Fitting: Frequentist and Bayesian Approaches](https://github.com/galastrostats/ModelFittingTutorial/blob/master/fitting_parameters_tutorial.md); Histograms, Hypothesis Testing, and Cross-Validation)
 
 ***
 
