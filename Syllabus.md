@@ -85,10 +85,10 @@ Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.
 Class Week 5:
 * [Basic Stats III continued](https://github.com/galastrostats/general/blob/master/BasicStatsIIIb.pdf)
 * Go over labs completed in prior weeks
-* Selection Effects, Stacking, Survival Analysis (applications to luminosity and mass functions)
+* Selection Effects, Bias Correction, and Survival Analysis
 
 Computer Lab Week 5:
-* Tutorials ([Model Fitting: Frequentist and Bayesian Approaches](https://github.com/galastrostats/ModelFittingTutorial/blob/master/fitting_parameters_tutorial.md); [Fit Choices](https://github.com/galastrostats/ModelFittingTutorial/blob/master/fitchoices.md); Histograms, Hypothesis Testing, and Cross-Validation)
+* Tutorials ([Model Fitting: Frequentist and Bayesian Approaches](https://github.com/galastrostats/ModelFittingTutorial/blob/master/fitting_parameters_tutorial.md); [Fitting Choices in the Frequentist Paradigm](https://github.com/galastrostats/ModelFittingTutorial/blob/master/fitchoices.md))
 
 ***
 
@@ -103,6 +103,7 @@ Class Week 6:
 * Receive take-home midterm challenge
 
 Computer Lab Week 6:
+* Tutorial (Histograms, Hypothesis Testing, and Cross-Validation)
 * Examine possible projects with team
 * Write up team project plan using form provided and get it approved
 
