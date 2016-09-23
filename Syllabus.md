@@ -83,9 +83,8 @@ Computer Lab Week 4:
 Reading Week 5: Ivezic **4.6,** _4.6.1,_ **4.7,** 4.7.1-4.7.2, _4.7.3-4.7.6,_ 4.8, **4.8.1-4.8.2,** _4.9, 4.9.\*_, **5.1, 5.1.\*, 5.2, 5.2.1,** _5.2.2-5.2.4,_ **5.3, 5.3.\*, 5.4,** 5.4.\*, **8.11, 8.11.1-8.11.4**
 
 Class Week 5:
-* [Basic Stats III continued](https://github.com/galastrostats/general/blob/master/BasicStatsIIIb.pdf)
+* [Basic Stats III continued](https://github.com/galastrostats/general/blob/master/BasicStatsIII.pdf) with discussion of [this code](https://github.com/galastrostats/ModelFittingTutorial/blob/master/paramfit2_nrun.py)
 * Go over labs completed in prior weeks
-* Selection Effects, Bias Correction, and Survival Analysis
 
 Computer Lab Week 5:
 * Tutorials ([Model Fitting: Frequentist and Bayesian Approaches](https://github.com/galastrostats/ModelFittingTutorial/blob/master/fitting_parameters_tutorial.md); [Fitting Choices in the Frequentist Paradigm](https://github.com/galastrostats/ModelFittingTutorial/blob/master/fitchoices.md))
