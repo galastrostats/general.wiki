@@ -96,14 +96,15 @@ Computer Lab Week 5:
 Reading Week 6: Ivezic 5.5, **5.6, 5.6.1,** _5.6.2-5.6.7,_ 5.7.\*, **5.8, 5.8.1-5.8.3,** 5.8.4-5.8.5, _5.8.6,_ **5.9**, _browse all sections of Chapters 6-9_
 
 Class Week 6:
-* MCMC vs. "brute force" Bayesian fitting; Histograms, Hypothesis Testing, and Cross-Validation
+* Histograms, Hypothesis Testing, and Cross-Validation
 * Step through sample project (PCA analysis of spectra)
 * Review project criteria
 * Discuss potential team projects
+* MCMC vs. "brute force" Bayesian fitting
 * Receive take-home midterm challenge
 
 Computer Lab Week 6:
-* Tutorial (Histograms, Hypothesis Testing, and Cross-Validation)
+* Tutorials ([Distributions](https://github.com/galastrostats/general/blob/master/distributions.md) and Cross-Validation)
 * Examine possible projects with team
 * Write up team project plan using form provided and get it approved
 
