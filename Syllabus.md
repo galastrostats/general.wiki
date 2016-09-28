@@ -114,7 +114,7 @@ Reading for Weeks 7-14:
 * VoxCharta abstracts and voting, each student one day per week
 
 Class pattern for Weeks 7-14:
-* 2-2.5 class times for student half-hour presentations (astrophysics articles and computational methods [seaborn?])
+* 1-2.5 class times for student half-hour presentations (astrophysics articles and computational methods [seaborn?])
 * 0.5-1 class time for computational tools and tricks (TT) and/or VoxCharta discussion
 
 Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group computer lab times
@@ -124,7 +124,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 7: MWF Oct 3/5/7 + Assigned Lab Times
 
-* M Start take-home midterm challenge in class
+* M Receive take-home midterm challenge in class
 * W Submit take-home midterm challenge in class + TT Topic: using VoxCharta
 * F Student Presenters:
 
