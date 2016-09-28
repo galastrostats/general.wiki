@@ -72,7 +72,7 @@
 | good to show off failure of PCA because H_2 relations are non-linear
 |-
 | 12
-| assess group velocity dispersions and gaussianity by various methods
+| assess group velocity dispersions and gaussianity by various methods to assess virialization and/or errors in group dynamical masses
 | TBD
 | compare to Figs. 5.5, 5.7, could use 5.8.5
 |-
@@ -80,4 +80,9 @@
 | assess shape of baryonic and stellar mass functions using KDE and optimal width/Bayesian block histograms (5.7.2)
 | TBD
 | compare vs. methods in Eckert et al. 2016
+|-
+| 14
+| compare stellar population synthesis modeling of compact dwarf galaxies using model families with and without binary stars in order to (a) assess overall likelihood that each family of models is correct and (b) assess how stellar mass or age predictions are affected by choice of model family
+| TBD
+| 
 |}
