@@ -103,7 +103,7 @@ Class Week 6:
 * MCMC vs. "brute force" Bayesian fitting
 
 Computer Lab Week 6:
-* Tutorials ([Histograms, KDE, and Hypothesis Tests for Comparing Distributions](https://github.com/galastrostats/general/blob/master/distributions.md); Cross-Validation)
+* Tutorials ([Histograms, KDE, and Hypothesis Tests for Comparing Distributions](https://github.com/galastrostats/general/blob/master/distributions.md); [Cross-Validation](https://github.com/galastrostats/general/blob/master/crossvalidation.md))
 
 ***
 
