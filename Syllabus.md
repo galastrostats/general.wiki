@@ -126,7 +126,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Receive take-home midterm challenge in class
 * W Submit take-home midterm challenge in class + TT Topic: using VoxCharta
-* F Student Presenters:
+* F Student Presenters: Erin Conn and Michael Hoffman
 
 ***
 
