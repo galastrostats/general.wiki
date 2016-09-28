@@ -98,14 +98,12 @@ Reading Week 6: Ivezic 5.5, **5.6, 5.6.1,** _5.6.2-5.6.7,_ 5.7.\*, **5.8, 5.8.1-
 Class Week 6:
 * Review project criteria and proprietary data guidelines
 * Step through sample project (PCA analysis of spectra)
-* Discuss potential team projects
+* Discuss potential team projects and available data
+* Go over labs completed in prior weeks (bootstrapping, model fitting, fitting choices)
 * MCMC vs. "brute force" Bayesian fitting
-* Receive take-home midterm challenge
 
 Computer Lab Week 6:
 * Tutorials ([Histograms, KDE, and Hypothesis Tests for Comparing Distributions](https://github.com/galastrostats/general/blob/master/distributions.md); Cross-Validation)
-* Examine possible projects with team
-* Write up team project plan using form provided and get it approved
 
 ***
 
@@ -116,17 +114,18 @@ Reading for Weeks 7-14:
 * VoxCharta abstracts and voting, each student one day per week
 
 Class pattern for Weeks 7-14:
-* two days for student half-hour presentations (astrophysics articles and computational methods)
-* one day split between computational tools and tricks and VoxCharta discussion
+* 2-2.5 class times for student half-hour presentations (astrophysics articles and computational methods)
+* 0.5-1 class time for computational tools and tricks (TT) and/or VoxCharta discussion
 
 Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group computer lab times
+(in week 7 examine possible projects with team, write up team project plan using form, and get it approved)
 
 ***
 
 ## Week 7: MWF Oct 3/5/7 + Assigned Lab Times
 
-* M Finish take-home midterm challenge in class
-* W Student Presenters:
+* M Start take-home midterm challenge in class
+* W Turn in take-home midterm challenge in class + TT Topic: using VoxCharta
 * F Student Presenters:
 
 ***
@@ -135,7 +134,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta + TT Topic: use of jupyter notebooks (tunneling, exporting to LaTeX, jupyter/ipython notebook conversion)
+* F VoxCharta + TT Topic: data analysis with pandas
 
 ***
 
@@ -150,7 +149,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta + TT Topic: advanced linux tools (screen, fg/bg, top, ps and top, aliases, wc, which, grep, locate, etc.)
+* F VoxCharta + TT topic: advanced linux tools (screen, fg/bg, top, ps and top, aliases, wc, which, grep, locate, etc.)
 
 ***
 
@@ -158,7 +157,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters:
 * W Student Presenters:
-* F VoxCharta + TT Topic: data analysis with pandas
+* F VoxCharta + Student Presenter:
 
 ***
 
