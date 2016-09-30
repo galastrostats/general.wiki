@@ -100,7 +100,7 @@ Class Week 6:
 * Step through sample project (PCA analysis of spectra)
 * Discuss potential team projects and available data
 * Go over labs completed in prior weeks (bootstrapping, model fitting, fitting choices)
-* [Basic Stats](https://github.com/galastrostats/general/blob/master/BasicStatsIV.pdf)
+* [Basic Stats IV: Cross Validation](https://github.com/galastrostats/general/blob/master/BasicStatsIV.pdf)
 
 Computer Lab Week 6:
 * Tutorials ([Histograms, KDE, and Hypothesis Tests for Comparing Distributions](https://github.com/galastrostats/general/blob/master/distributions.md); [Cross-Validation](https://github.com/galastrostats/general/blob/master/crossvalidation.md))
