@@ -1,5 +1,5 @@
 <b>Team projects should:</b>
-*  cross chapter boundaries in the Ivezic text (including using later chapters 6+)
+*  cross chapter boundaries in the Ivezic text (including using something from later chapters 6-9)
 *  compare methods for at least one analysis step, one method per team member
 *  employ Bayesian methods at some point
 *  employ k-fold cross validation at some point
