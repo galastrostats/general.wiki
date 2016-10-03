@@ -125,7 +125,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 ## Week 7: MWF Oct 3/5/7 + Assigned Lab Times
 
 * MCMC vs. "brute force" Bayesian fitting
-* Finish going over PCA sample project and solutions to last week's tutorials on [distributions](https://github.com/galastrostats/general/blob/master/dists1.md) and [cross-validation](https://github.com/galastrostats/general/blob/master/dists2.md)
+* Finish going over PCA sample project and solutions to last week's tutorials on [distributions](https://github.com/galastrostats/general/blob/master/dists1.py) and [cross-validation](https://github.com/galastrostats/general/blob/master/dists2.py)
 
 * M Receive take-home midterm challenge in class
 * W Submit take-home midterm challenge in class + TT Topic: using VoxCharta
