@@ -142,30 +142,30 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 9: MW Oct 17/19 + Assigned Lab Times
 
-* M Student Presenters: 
-* W Student Presenters:
+* M Student Presenters: Mark Tierney, Josh Horowitz
+* W Student Presenters: Corey Dearing, Chase Hatcher
 
 ***
 
 ## Week 10: MWF Oct 24/26/28 + Assigned Lab Times
 
-* M Student Presenters:
-* W Student Presenters:
+* M Student Presenters: Stephen Fanale, Michael Hoffman
+* W Student Presenters: Michael Palumbo, Lucas Dehart
 * F VoxCharta + TT topic: advanced linux tools (screen, fg/bg, top, ps and top, aliases, wc, which, grep, locate, etc.)
 
 ***
 
 ## Week 11: MWF Oct 31/Nov 2/4 + Assigned Lab Times
 
-* M Student Presenters:
-* W Student Presenters:
-* F VoxCharta + Student Presenter:
+* M Student Presenters: Charlie Bonfield, Erin Conn
+* W Student Presenters: Sten Delos, Patrick O'Brien
+* F VoxCharta + Student Presenter: Sheridan Green
 
 ***
 
 ## Week 12: MWF Nov 7/9/11 + Assigned Lab Times
 
-* M Student Presenters:
+* M Student Presenters: 
 * W Student Presenters:
 * F VoxCharta + Student Presenter:
 
