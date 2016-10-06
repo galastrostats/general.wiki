@@ -134,7 +134,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 8: MWF Oct 10/12/14 + Assigned Lab Times
 
-* M Student Presenters: Michael Palumbo, Patrick O'Brien
+* M Student Presenters: Michael Palumbo, Patrick O'Brien (MCMC)
 * W Student Presenters: Callie Hood, Kristy Sakano
 * F VoxCharta + TT Topic: data analysis with pandas
 
