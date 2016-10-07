@@ -179,15 +179,18 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ***
 
-## Week 14: MWF Nov 21/23/25 + Assigned Lab Times
+## Week 14: M Nov 21 + Assigned Lab Times
 
 * M Student Presenters: Chase Hatcher, Gibson Bennett
-* W Student Presenters: Stephen Fanale, Charlie Bonfield
-* F VoxCharta + TT Topic: python multi-threading
+* WF Happy Thanksgiving!
 
 ***
 
-## Week 15: M Nov 28 Final Team Presentations Begin
+## Week 15: MWF Nov 28/30/Dec 2 + Assigned Lab Times
+
+* M Student Presenters: VoxCharta + TT Topic: python multi-threading
+* W Student Presenters: Stephen Fanale, Charlie Bonfield
+* F Dec 2 Final Team Presentations Begin
 
 ## Week 16: MW Dec 5/7 Final Team Presentations Continue
 
