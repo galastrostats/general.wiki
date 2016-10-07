@@ -158,7 +158,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 ## Week 11: MWF Oct 31/Nov 2/4 + Assigned Lab Times
 
 * M Student Presenters: Charlie Bonfield, Erin Conn
-* W Student Presenters: Sten Delos, Patrick O'Brien
+* W Student Presenters: Sten Delos (correlation functions), Patrick O'Brien
 * F VoxCharta + Student Presenter: Sheridan Green
 
 ***
@@ -181,7 +181,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 14: M Nov 21 + Assigned Lab Times
 
-* M Student Presenters: Chase Hatcher, Gibson Bennett
+* M Student Presenters: Chase Hatcher, Gibson Bennett (integration of Python with other languages such as C/C++, R, etc)
 * WF Happy Thanksgiving!
 
 ***
