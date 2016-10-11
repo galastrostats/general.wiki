@@ -143,7 +143,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 ## Week 9: MW Oct 17/19 + Assigned Lab Times
 
 * M Student Presenters: Mark Tierney, Josh Horowitz
-* W Student Presenters: Corey Dearing, Chase Hatcher
+* W VoxCharta + Student Presenter: Chase Hatcher
 
 ***
 
@@ -165,7 +165,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 12: MWF Nov 7/9/11 + Assigned Lab Times
 
-* M Student Presenters: Callie Hood, Corey Dearing
+* M Student Presenters: Callie Hood, TBD
 * W Student Presenters: Kristy Sakano, Mark Tierney
 * F VoxCharta + Student Presenter: Gibson Bennett
 
@@ -188,7 +188,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 15: MWF Nov 28/30/Dec 2 + Assigned Lab Times + Final Team Presentations Begin
 
-* M Student Presenters: VoxCharta + TT Topic: python multi-threading
+* M Student Presenters: VoxCharta [last one] + TT Topic: python multi-threading
 * W Student Presenters: Stephen Fanale, Charlie Bonfield
 * F Dec 2 Final Team Presentations Begin [no staffed lab times on this date or thereafter]
 
