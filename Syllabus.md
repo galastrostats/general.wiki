@@ -144,6 +144,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters: Mark Tierney ([arXiv:1610.03656](https://arxiv.org/pdf/1610.03656.pdf)), Josh Horowitz ([1607.03915](https://arxiv.org/pdf/1607.03915v1.pdf))
 * W VoxCharta + Student Presenter: Chase Hatcher (Decision Trees)
+* Jupyter Notebook Review after Wed labs
 
 ***
 
@@ -160,6 +161,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 * M Student Presenters: Charlie Bonfield, Erin Conn
 * W Student Presenters: Sten Delos (correlation functions), Patrick O'Brien
 * F VoxCharta + Student Presenter: Sheridan Green
+* Jupyter Notebook Review after Fri labs
 
 ***
 
@@ -176,6 +178,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 * M Student Presenters: Lucas Dehart, Sten Delos
 * W Student Presenters: Josh Horowitz, Sheridan Green
 * F VoxCharta + TT Topic: automating OS and code interactions with pexpect
+* Jupyter Notebook Review after Fri labs
 
 ***
 
