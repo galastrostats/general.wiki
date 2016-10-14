@@ -136,7 +136,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters: Michael Palumbo ([slides](https://github.com/galastrostats/general/blob/master/PalumboStructuralEvolutionofEarly-TypeGalaxies.pdf) on [arXiv:1305.6931](https://arxiv.org/abs/1305.6931)), Patrick O'Brien ([MCMC](https://github.com/galastrostats/general/blob/master/MCMC_presentation_obrien.pdf))
 * W Student Presenters: Callie Hood ([slides](https://github.com/galastrostats/general/blob/master/Hood_articlepresentation.pdf) on [arXiv:1609.09090](https://arxiv.org/pdf/1609.09090.pdf)), Kristy Sakano ([basis and polynomial regression](https://github.com/galastrostats/general/blob/master/Polynomial_and_Basis_RegressionSakano.pdf))
-* F VoxCharta + TT Topic: data analysis with pandas
+* F VoxCharta + TT Topic: [data analysis with pandas](https://github.com/galastrostats/general/blob/master/pandas_tutorial.ipynb)
 
 ***
 
