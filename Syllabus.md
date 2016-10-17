@@ -142,7 +142,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 9: MW Oct 17/19 + Assigned Lab Times
 
-* M Student Presenters: Mark Tierney ([arXiv:1610.03656](https://arxiv.org/pdf/1610.03656.pdf)), Josh Horowitz ([1607.03915](https://arxiv.org/pdf/1607.03915v1.pdf))
+* M Student Presenters: Mark Tierney ([slides](https://github.com/galastrostats/general/blob/master/GasFractionandDepletionTierney.pdf) on [arXiv:1610.03656](https://arxiv.org/pdf/1610.03656.pdf)), Josh Horowitz ([slides](https://github.com/galastrostats/general/blob/master/HorowitzPovicPaper.pdf) on [1607.03915](https://arxiv.org/pdf/1607.03915v1.pdf))
 * W VoxCharta + Student Presenter: Chase Hatcher (Decision Trees)
 * Jupyter Notebook Review after Wed labs
 
