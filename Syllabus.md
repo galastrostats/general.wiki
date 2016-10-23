@@ -151,7 +151,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 ## Week 10: MWF Oct 24/26/28 + Assigned Lab Times
 
 * M Student Presenters: Michael Hoffman, Stephen Fanale
-* W Student Presenters: Michael Palumbo, Lucas Dehart
+* W Student Presenters: Michael Palumbo (advanced FFTs), Lucas Dehart
 * F VoxCharta + TT topic: advanced linux tools (screen, fg/bg, top, ps and top, aliases, wc, which, grep, locate, etc.)
 
 ***
