@@ -151,7 +151,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 ## Week 10: MWF Oct 24/26/28 + Assigned Lab Times
 
 * M Student Presenters: Michael Hoffman ([slides](https://github.com/galastrostats/general/blob/master/BPASSpresentationHoffman.pdf) on [arXiv:1602.03790](https://arxiv.org/pdf/1602.03790v6.pdf)), Stephen Fanale (clustering techniques)
-* VoxCharta + W Student Presenter: Michael Palumbo (advanced FFTs)
+* W VoxCharta + Student Presenter: Michael Palumbo (advanced FFTs)
 * F VoxCharta + TT topic: advanced linux tools (screen, fg/bg, top, ps and top, aliases, wc, which, grep, locate, etc.)
 
 ***
