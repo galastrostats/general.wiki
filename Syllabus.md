@@ -160,7 +160,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters: Charlie Bonfield (neural networks), Erin Conn
 * W Student Presenters: Sten Delos (correlation functions), Patrick O'Brien ([arXiv:1610.06566](https://arxiv.org/abs/1610.06566v1))
-* F VoxCharta + Student Presenter: Sheridan Green
+* F VoxCharta + Student Presenter: Sheridan Green ([arXiv:1609.05917](https://arxiv.org/abs/1609.05917) and [arXiv:1610.06183](https://arxiv.org/abs/1610.06183))
 * Jupyter Notebook Review after Fri labs
 
 ***
