@@ -159,7 +159,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 ## Week 11: MWF Oct 31/Nov 2/4 + Assigned Lab Times
 
 * M Student Presenters: Charlie Bonfield ([neural networks](https://github.com/galastrostats/general/blob/master/Bonfield_NeuralNetworks.pdf)), Erin Conn ([slides](https://github.com/galastrostats/general/blob/master/Monoceros_Conn.pdf) on [arXiv:1205.3177] (https://arxiv.org/abs/1205.3177) and [arXiv:1205.3177](https://arxiv.org/abs/1207.2749))
-* W Student Presenters: Sten Delos (correlation functions), Patrick O'Brien ([arXiv:1610.06566](https://arxiv.org/abs/1610.06566v1))
+* W Student Presenters: Sten Delos ([correlation functions](https://github.com/galastrostats/general/blob/master/correlation_functions_sten.pdf)), Patrick O'Brien ([slides](https://github.com/galastrostats/general/blob/master/Astro_presentation_obrien.pdf) on [arXiv:1610.06566](https://arxiv.org/abs/1610.06566v1))
 * F VoxCharta + Student Presenter: Sheridan Green ([arXiv:1609.05917](https://arxiv.org/abs/1609.05917) and [arXiv:1610.06183](https://arxiv.org/abs/1610.06183))
 * Jupyter Notebook Review after Fri labs
 
