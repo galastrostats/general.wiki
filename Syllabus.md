@@ -175,7 +175,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 13: MWF Nov 14/16/18 + Assigned Lab Times
 
-* M Student Presenters: Lucas Dehart, Sten Delos
+* M Student Presenters: Lucas Dehart, Sten Delos ([arXiv:1603.08924](https://arxiv.org/abs/1603.08924))
 * W Student Presenters: Josh Horowitz, Sheridan Green
 * F VoxCharta + TT Topic: automating OS and code interactions with pexpect
 * Jupyter Notebook Review after Fri labs
