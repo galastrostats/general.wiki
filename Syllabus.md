@@ -167,7 +167,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 12: MWF Nov 7/9/11 + Assigned Lab Times
 
-* M Student Presenters: Callie Hood (optimization and evaluation of classifiers), Lucas Dehart
+* M Student Presenters: Callie Hood (optimization and evaluation of classifiers), Lucas Dehart (swarm intelligence)
 * W Student Presenters: Kristy Sakano ([arXiv:1610.05301](https://arxiv.org/abs/1610.05301)), Mark Tierney (Bayesian networks)
 * F VoxCharta + Student Presenter: Gibson Bennett ([arXiv:1609.00023](https://arxiv.org/abs/1609.00023))
 
