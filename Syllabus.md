@@ -175,7 +175,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 13: MWF Nov 14/16/18 + Assigned Lab Times
 
-* M Student Presenters: Lucas Dehart, TT topic: advanced Jupyter notebook skills
+* M Student Presenters: Lucas Dehart ([arXiv:1610.06578](https://arxiv.org/abs/1610.06578v2)), TT topic: advanced Jupyter notebook skills (Rohan)
 * W Student Presenters: Josh Horowitz (discriminant analysis), Sheridan Green (python multi-threading)
 * F VoxCharta + Student Presenter: Sten Delos ([arXiv:1603.08924](https://arxiv.org/abs/1603.08924))
 * Jupyter Notebook Review after Fri labs
