@@ -193,7 +193,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters: VoxCharta [last one] + TT Topic: automating OS and code interactions with pexpect
 * W Student Presenters: Stephen Fanale, Charlie Bonfield
-* F Dec 2 Final Team Presentations Begin [no staffed lab times on this date or thereafter]
+* F Dec 2 Course Evaluation; Final Team Presentations Begin [no staffed lab times on this date or thereafter]
 
 ## Week 16: MW Dec 5/7 Final Team Presentations Continue
 
