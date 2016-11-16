@@ -184,7 +184,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 14: M Nov 21 + Assigned Lab Times
 
-* M Student Presenters: Chase Hatcher, Gibson Bennett (integration of Python with other languages such as C/C++, R, etc)
+* M Student Presenters: Chase Hatcher ([arXiv:1607.07445](https://arxiv.org/abs/1607.07445)), Gibson Bennett (integration of Python with other languages such as C/C++, R, etc)
 * WF Happy Thanksgiving!
 
 ***
