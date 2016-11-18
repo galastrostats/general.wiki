@@ -177,7 +177,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters: Lucas Dehart ([slides](https://github.com/galastrostats/general/blob/master/MetallicityPresentation.pdf) on [arXiv:1610.06578](https://arxiv.org/abs/1610.06578v2)), TT topic: [advanced Jupyter notebook skills](https://github.com/galastrostats/general/blob/master/notebook_tips_tricks.ipynb) (Rohan)
 * W Student Presenters: Josh Horowitz ([discriminant analysis](https://github.com/galastrostats/general/blob/master/DiscriminantAnalysis.pdf)), Sheridan Green ([python multi-processing](https://github.com/galastrostats/general/blob/master/PythonMultiprocessing.ipynb))
-* F VoxCharta + Student Presenter: Sten Delos ([arXiv:1603.08924](https://arxiv.org/abs/1603.08924))
+* F VoxCharta + Student Presenter: Sten Delos ([slides](https://github.com/galastrostats/general/blob/master/3point_sten.pdf) on [arXiv:1603.08924](https://arxiv.org/abs/1603.08924))
 * Jupyter Notebook Review after Fri labs
 
 ***
