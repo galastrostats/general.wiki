@@ -191,10 +191,13 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 ## Week 15: MWF Nov 28/30/Dec 2 + Assigned Lab Times + Final Team Presentations Begin
 
-* M Student Presenters: VoxCharta [last one] + TT Topic: automating OS and code interactions with pexpect
+* M Student Presenters: VoxCharta [last one; double length]
 * W Student Presenters: Stephen Fanale ([slides](https://github.com/galastrostats/general/blob/master/MassiveUCDs.pdf) on [arXiv:1610.06174](https://arxiv.org/abs/1610.06174)), Charlie Bonfield ([slides](https://github.com/galastrostats/general/blob/master/Bonfield_rSFR_presentation.pdf) on [arXiv:1611.02713](https://arxiv.org/abs/1611.02713))
-* F Dec 2 Course Evaluation; Final Team Presentations Begin [no staffed lab times on this date or thereafter]
+* F Dec 2 TT Topic: automating OS and code interactions with pexpect; Course Evaluation [no staffed lab times on this date or thereafter]
 
-## Week 16: MW Dec 5/7 Final Team Presentations Continue
+## Week 16: MW Dec 5/7 Final Team Presentations
+* M Dec 5 Team Presentations:
+* W Dec 7 (9:30-11) Team Presentations:
+* Final notebooks due on GitHub by midnight Dec 7th; final intrateam evaluations due on Sakai by midnight Dec 8th
 
 ## Final Exam: Friday December 16th 8am
