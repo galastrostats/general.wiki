@@ -193,7 +193,7 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 
 * M Student Presenters: VoxCharta [last one; double length]
 * W Student Presenters: Stephen Fanale ([slides](https://github.com/galastrostats/general/blob/master/MassiveUCDs.pdf) on [arXiv:1610.06174](https://arxiv.org/abs/1610.06174)), Charlie Bonfield ([slides](https://github.com/galastrostats/general/blob/master/Bonfield_rSFR_presentation.pdf) on [arXiv:1611.02713](https://arxiv.org/abs/1611.02713))
-* F Dec 2 TT Topic: automating OS and code interactions with pexpect; Course Evaluation [no staffed lab times on this date or thereafter]
+* F Dec 2 TT Topic: [automating OS and code interactions with pexpect](https://github.com/galastrostats/general/blob/master/pexpect.pdf); Course Evaluation [no staffed lab times on this date or thereafter]
 
 ## Week 16: MW Dec 5/7 Final Team Presentations
 * M Dec 5 Team Presentations: 3D Shapes, Inclinations
