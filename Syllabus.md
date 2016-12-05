@@ -196,8 +196,8 @@ Computer Lab for Weeks 7-14: 6 hours per week spent on project at assigned group
 * F Dec 2 TT Topic: [automating OS and code interactions with pexpect](https://github.com/galastrostats/general/blob/master/pexpect.pdf); Course Evaluation [no staffed lab times on this date or thereafter]
 
 ## Week 16: MW Dec 5/7 Final Team Presentations
-* M Dec 5 Team Presentations: 3D Shapes, Inclinations
-* W Dec 7 (9:30-11) Team Presentations: Correlation Functions, AGN, Binary Stellar Pops
+* M Dec 5 Team Presentations: 3D Shapes
+* W Dec 7 (9-11) Team Presentations: Inclinations, Correlation Functions, AGN, Binary Stellar Pops
 * Final notebooks due on GitHub by midnight Dec 7th; final intrateam evaluations due on Sakai by midnight Dec 8th
 
 ## Final Exam: Friday December 16th 8am
